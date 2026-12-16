@@ -103,6 +103,8 @@ For V1 migration, helper commands, disk caching, filters, and legacy configurati
 
 Enrichment is opt-in. Without `modelInfoFormat`, the plugin does not contact external metadata sources and leaves unknown fields unset.
 
+Discovery also reads explicit boolean capability flags (tools, reasoning, image, video, audio) and advertised reasoning_efforts from model-list entries. Provider-specific enrichment takes precedence. Radiance users can choose modelInfoFormat: "vllm" to additionally discover max_model_len.
+
 Supported formats include:
 
 `aiproxy`, `bifrost`, `cliproxyapi`, `gproxy`, `litellm`, `litellm-inline`, `lmstudio`, `llama-swap`, `localai`, `models.dev`, `ollama`, `omniroute`, `openrouter`, and `vllm`.
